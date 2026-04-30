@@ -1,0 +1,18 @@
+[
+    {
+        "id":4,
+        "nombre":"Daniela Casta\u00f1o",
+        "salario_base":2900000,
+        "documento":"10056789",
+        "fechaIngreso":"2020-09-10",
+        "sede":"Centro Comercial Viva"
+    },
+    {
+        "id":5,
+        "nombre":"Mateo Londo\u00f1o",
+        "salario_base":2700000,
+        "documento":"10067890",
+        "fechaIngreso":"2022-11-05",
+        "sede":"Centro Comercial Santaf\u00e9"
+    }
+]

@@ -1,0 +1,1072 @@
+[
+    {
+        "producto":"Teclado Mec\u00e1nico Rgb",
+        "categoria":"Hogar",
+        "precioUnitario":275000,
+        "cantidad":4,
+        "asesor":"Andr\u00e9s Morales",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-03-30",
+        "total":1100000
+    },
+    {
+        "producto":"Teclado Mec\u00e1nico Rgb",
+        "categoria":"Streaming",
+        "precioUnitario":275000,
+        "cantidad":6,
+        "asesor":"Luisa Fernanda Gil",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-02-09",
+        "total":1650000
+    },
+    {
+        "producto":"Mouse Ergon\u00f3mico Inal\u00e1mbrico",
+        "categoria":"Hogar",
+        "precioUnitario":145000,
+        "cantidad":2,
+        "asesor":"Juliana Restrepo",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-01-19",
+        "total":290000
+    },
+    {
+        "producto":"Hub Usb-C 7 Puertos",
+        "categoria":"Streaming",
+        "precioUnitario":165000,
+        "cantidad":1,
+        "asesor":"Mateo Londo\u00f1o",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-01-27",
+        "total":165000
+    },
+    {
+        "producto":"Aud\u00edfonos Bluetooth Pro",
+        "categoria":"Otros",
+        "precioUnitario":189000,
+        "cantidad":5,
+        "asesor":"Daniela Casta\u00f1o",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-01-14",
+        "total":945000
+    },
+    {
+        "producto":"Smartwatch Serie 5",
+        "categoria":"Movilidad",
+        "precioUnitario":320000,
+        "cantidad":6,
+        "asesor":"Juliana Restrepo",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-03-07",
+        "total":1920000
+    },
+    {
+        "producto":"L\u00e1mpara Led Con Puerto Usb",
+        "categoria":"Streaming",
+        "precioUnitario":88000,
+        "cantidad":3,
+        "asesor":"Camilo Herrera",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-02-21",
+        "total":264000
+    },
+    {
+        "producto":"Mouse Ergon\u00f3mico Inal\u00e1mbrico",
+        "categoria":"Streaming",
+        "precioUnitario":145000,
+        "cantidad":1,
+        "asesor":"Sebasti\u00e1n R\u00edos",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-01-13",
+        "total":145000
+    },
+    {
+        "producto":"Auriculares Gamer Surround",
+        "categoria":"Oficina",
+        "precioUnitario":210000,
+        "cantidad":6,
+        "asesor":"Daniela Casta\u00f1o",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-01-16",
+        "total":1260000
+    },
+    {
+        "producto":"Smartwatch Serie 5",
+        "categoria":"Streaming",
+        "precioUnitario":320000,
+        "cantidad":1,
+        "asesor":"Camilo Herrera",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-03-19",
+        "total":320000
+    },
+    {
+        "producto":"Soporte Para Laptop Ajustable",
+        "categoria":"Hogar",
+        "precioUnitario":115000,
+        "cantidad":2,
+        "asesor":"Luisa Fernanda Gil",
+        "sede":"Sin Sede",
+        "fecha":"2026-01-20",
+        "total":230000
+    },
+    {
+        "producto":"Teclado Mec\u00e1nico Rgb",
+        "categoria":"Hogar",
+        "precioUnitario":275000,
+        "cantidad":2,
+        "asesor":"Juliana Restrepo",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-03-08",
+        "total":550000
+    },
+    {
+        "producto":"Hub Usb-C 7 Puertos",
+        "categoria":"Hogar",
+        "precioUnitario":165000,
+        "cantidad":2,
+        "asesor":"Andr\u00e9s Morales",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-02-23",
+        "total":330000
+    },
+    {
+        "producto":"Cargador Inal\u00e1mbrico 15W",
+        "categoria":"Gaming",
+        "precioUnitario":98000,
+        "cantidad":1,
+        "asesor":"Valeria Ospina",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-02-06",
+        "total":98000
+    },
+    {
+        "producto":"Mouse Ergon\u00f3mico Inal\u00e1mbrico",
+        "categoria":"Hogar",
+        "precioUnitario":145000,
+        "cantidad":1,
+        "asesor":"Mateo Londo\u00f1o",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-03-31",
+        "total":145000
+    },
+    {
+        "producto":"Aud\u00edfonos Bluetooth Pro",
+        "categoria":"Gaming",
+        "precioUnitario":189000,
+        "cantidad":1,
+        "asesor":"Daniela Casta\u00f1o",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-02-03",
+        "total":189000
+    },
+    {
+        "producto":"Cargador Inal\u00e1mbrico 15W",
+        "categoria":"Oficina",
+        "precioUnitario":98000,
+        "cantidad":1,
+        "asesor":"Mateo Londo\u00f1o",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-02-13",
+        "total":98000
+    },
+    {
+        "producto":"Auriculares Gamer Surround",
+        "categoria":"Oficina",
+        "precioUnitario":210000,
+        "cantidad":6,
+        "asesor":"Andr\u00e9s Morales",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-01-15",
+        "total":1260000
+    },
+    {
+        "producto":"Cargador Inal\u00e1mbrico 15W",
+        "categoria":"Streaming",
+        "precioUnitario":98000,
+        "cantidad":1,
+        "asesor":"Andr\u00e9s Morales",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-01-19",
+        "total":98000
+    },
+    {
+        "producto":"Smartwatch Serie 5",
+        "categoria":"Movilidad",
+        "precioUnitario":320000,
+        "cantidad":3,
+        "asesor":"Luisa Fernanda Gil",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-01-26",
+        "total":960000
+    },
+    {
+        "producto":"L\u00e1mpara Led Con Puerto Usb",
+        "categoria":"Hogar",
+        "precioUnitario":88000,
+        "cantidad":3,
+        "asesor":"Valeria Ospina",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-02-05",
+        "total":264000
+    },
+    {
+        "producto":"Aud\u00edfonos Bluetooth Pro",
+        "categoria":"Gaming",
+        "precioUnitario":189000,
+        "cantidad":6,
+        "asesor":"Daniela Casta\u00f1o",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-03-26",
+        "total":1134000
+    },
+    {
+        "producto":"Teclado Mec\u00e1nico Rgb",
+        "categoria":"Streaming",
+        "precioUnitario":275000,
+        "cantidad":2,
+        "asesor":"Sebasti\u00e1n R\u00edos",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-03-05",
+        "total":550000
+    },
+    {
+        "producto":"L\u00e1mpara Led Con Puerto Usb",
+        "categoria":"Streaming",
+        "precioUnitario":88000,
+        "cantidad":6,
+        "asesor":"Sebasti\u00e1n R\u00edos",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-01-16",
+        "total":528000
+    },
+    {
+        "producto":"Cargador Inal\u00e1mbrico 15W",
+        "categoria":"Hogar",
+        "precioUnitario":98000,
+        "cantidad":6,
+        "asesor":"Sebasti\u00e1n R\u00edos",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-01-16",
+        "total":588000
+    },
+    {
+        "producto":"Soporte Para Laptop Ajustable",
+        "categoria":"Hogar",
+        "precioUnitario":115000,
+        "cantidad":2,
+        "asesor":"Daniela Casta\u00f1o",
+        "sede":"Sin Sede",
+        "fecha":"2026-02-19",
+        "total":230000
+    },
+    {
+        "producto":"Cargador Inal\u00e1mbrico 15W",
+        "categoria":"Hogar",
+        "precioUnitario":98000,
+        "cantidad":1,
+        "asesor":"Andr\u00e9s Morales",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-01-15",
+        "total":98000
+    },
+    {
+        "producto":"Smartwatch Serie 5",
+        "categoria":"Streaming",
+        "precioUnitario":320000,
+        "cantidad":3,
+        "asesor":"Sebasti\u00e1n R\u00edos",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-02-23",
+        "total":960000
+    },
+    {
+        "producto":"L\u00e1mpara Led Con Puerto Usb",
+        "categoria":"Gaming",
+        "precioUnitario":88000,
+        "cantidad":4,
+        "asesor":"Sebasti\u00e1n R\u00edos",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-01-18",
+        "total":352000
+    },
+    {
+        "producto":"Hub Usb-C 7 Puertos",
+        "categoria":"Oficina",
+        "precioUnitario":165000,
+        "cantidad":4,
+        "asesor":"Mateo Londo\u00f1o",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-01-17",
+        "total":660000
+    },
+    {
+        "producto":"Auriculares Gamer Surround",
+        "categoria":"Oficina",
+        "precioUnitario":210000,
+        "cantidad":2,
+        "asesor":"Juliana Restrepo",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-02-01",
+        "total":420000
+    },
+    {
+        "producto":"Mouse Ergon\u00f3mico Inal\u00e1mbrico",
+        "categoria":"Oficina",
+        "precioUnitario":145000,
+        "cantidad":6,
+        "asesor":"Luisa Fernanda Gil",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-02-15",
+        "total":870000
+    },
+    {
+        "producto":"Mouse Ergon\u00f3mico Inal\u00e1mbrico",
+        "categoria":"Otros",
+        "precioUnitario":145000,
+        "cantidad":4,
+        "asesor":"Juliana Restrepo",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-01-11",
+        "total":580000
+    },
+    {
+        "producto":"Soporte Para Laptop Ajustable",
+        "categoria":"Oficina",
+        "precioUnitario":115000,
+        "cantidad":1,
+        "asesor":"Daniela Casta\u00f1o",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-01-10",
+        "total":115000
+    },
+    {
+        "producto":"Teclado Mec\u00e1nico Rgb",
+        "categoria":"Otros",
+        "precioUnitario":275000,
+        "cantidad":1,
+        "asesor":"Andr\u00e9s Morales",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-02-11",
+        "total":275000
+    },
+    {
+        "producto":"Mouse Ergon\u00f3mico Inal\u00e1mbrico",
+        "categoria":"Otros",
+        "precioUnitario":145000,
+        "cantidad":5,
+        "asesor":"Juliana Restrepo",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-02-19",
+        "total":725000
+    },
+    {
+        "producto":"Hub Usb-C 7 Puertos",
+        "categoria":"Hogar",
+        "precioUnitario":165000,
+        "cantidad":3,
+        "asesor":"Juliana Restrepo",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-03-18",
+        "total":495000
+    },
+    {
+        "producto":"Hub Usb-C 7 Puertos",
+        "categoria":"Streaming",
+        "precioUnitario":165000,
+        "cantidad":1,
+        "asesor":"Valeria Ospina",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-02-28",
+        "total":165000
+    },
+    {
+        "producto":"Smartwatch Serie 5",
+        "categoria":"Streaming",
+        "precioUnitario":320000,
+        "cantidad":2,
+        "asesor":"Andr\u00e9s Morales",
+        "sede":"Sin Sede",
+        "fecha":"2026-03-13",
+        "total":640000
+    },
+    {
+        "producto":"C\u00e1mara Web Full Hd",
+        "categoria":"Movilidad",
+        "precioUnitario":230000,
+        "cantidad":4,
+        "asesor":"Juliana Restrepo",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-02-03",
+        "total":920000
+    },
+    {
+        "producto":"Mouse Ergon\u00f3mico Inal\u00e1mbrico",
+        "categoria":"Streaming",
+        "precioUnitario":145000,
+        "cantidad":5,
+        "asesor":"Daniela Casta\u00f1o",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-03-31",
+        "total":725000
+    },
+    {
+        "producto":"C\u00e1mara Web Full Hd",
+        "categoria":"Streaming",
+        "precioUnitario":230000,
+        "cantidad":4,
+        "asesor":"Sebasti\u00e1n R\u00edos",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-01-11",
+        "total":920000
+    },
+    {
+        "producto":"L\u00e1mpara Led Con Puerto Usb",
+        "categoria":"Oficina",
+        "precioUnitario":88000,
+        "cantidad":1,
+        "asesor":"Sebasti\u00e1n R\u00edos",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-03-19",
+        "total":88000
+    },
+    {
+        "producto":"Cargador Inal\u00e1mbrico 15W",
+        "categoria":"Otros",
+        "precioUnitario":98000,
+        "cantidad":3,
+        "asesor":"Valeria Ospina",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-02-15",
+        "total":294000
+    },
+    {
+        "producto":"Teclado Mec\u00e1nico Rgb",
+        "categoria":"Movilidad",
+        "precioUnitario":275000,
+        "cantidad":5,
+        "asesor":"Juliana Restrepo",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-01-19",
+        "total":1375000
+    },
+    {
+        "producto":"Smartwatch Serie 5",
+        "categoria":"Oficina",
+        "precioUnitario":320000,
+        "cantidad":1,
+        "asesor":"Luisa Fernanda Gil",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-02-08",
+        "total":320000
+    },
+    {
+        "producto":"Aud\u00edfonos Bluetooth Pro",
+        "categoria":"Gaming",
+        "precioUnitario":189000,
+        "cantidad":1,
+        "asesor":"Daniela Casta\u00f1o",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-02-10",
+        "total":189000
+    },
+    {
+        "producto":"Cargador Inal\u00e1mbrico 15W",
+        "categoria":"Oficina",
+        "precioUnitario":98000,
+        "cantidad":4,
+        "asesor":"Andr\u00e9s Morales",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-01-05",
+        "total":392000
+    },
+    {
+        "producto":"C\u00e1mara Web Full Hd",
+        "categoria":"Gaming",
+        "precioUnitario":230000,
+        "cantidad":3,
+        "asesor":"Andr\u00e9s Morales",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-02-25",
+        "total":690000
+    },
+    {
+        "producto":"L\u00e1mpara Led Con Puerto Usb",
+        "categoria":"Hogar",
+        "precioUnitario":88000,
+        "cantidad":4,
+        "asesor":"Valeria Ospina",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-03-15",
+        "total":352000
+    },
+    {
+        "producto":"Soporte Para Laptop Ajustable",
+        "categoria":"Streaming",
+        "precioUnitario":115000,
+        "cantidad":1,
+        "asesor":"Daniela Casta\u00f1o",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-03-13",
+        "total":115000
+    },
+    {
+        "producto":"Hub Usb-C 7 Puertos",
+        "categoria":"Streaming",
+        "precioUnitario":165000,
+        "cantidad":6,
+        "asesor":"Andr\u00e9s Morales",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-03-15",
+        "total":990000
+    },
+    {
+        "producto":"L\u00e1mpara Led Con Puerto Usb",
+        "categoria":"Oficina",
+        "precioUnitario":88000,
+        "cantidad":2,
+        "asesor":"Sebasti\u00e1n R\u00edos",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-03-08",
+        "total":176000
+    },
+    {
+        "producto":"Teclado Mec\u00e1nico Rgb",
+        "categoria":"Gaming",
+        "precioUnitario":275000,
+        "cantidad":2,
+        "asesor":"Sebasti\u00e1n R\u00edos",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-03-27",
+        "total":550000
+    },
+    {
+        "producto":"Smartwatch Serie 5",
+        "categoria":"Hogar",
+        "precioUnitario":320000,
+        "cantidad":1,
+        "asesor":"Mateo Londo\u00f1o",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-03-29",
+        "total":320000
+    },
+    {
+        "producto":"Teclado Mec\u00e1nico Rgb",
+        "categoria":"Otros",
+        "precioUnitario":275000,
+        "cantidad":5,
+        "asesor":"Camilo Herrera",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-03-06",
+        "total":1375000
+    },
+    {
+        "producto":"Aud\u00edfonos Bluetooth Pro",
+        "categoria":"Hogar",
+        "precioUnitario":189000,
+        "cantidad":2,
+        "asesor":"Daniela Casta\u00f1o",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-01-27",
+        "total":378000
+    },
+    {
+        "producto":"Smartwatch Serie 5",
+        "categoria":"Streaming",
+        "precioUnitario":320000,
+        "cantidad":2,
+        "asesor":"Valeria Ospina",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-01-27",
+        "total":640000
+    },
+    {
+        "producto":"Smartwatch Serie 5",
+        "categoria":"Otros",
+        "precioUnitario":320000,
+        "cantidad":6,
+        "asesor":"Valeria Ospina",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-03-03",
+        "total":1920000
+    },
+    {
+        "producto":"Hub Usb-C 7 Puertos",
+        "categoria":"Oficina",
+        "precioUnitario":165000,
+        "cantidad":6,
+        "asesor":"Daniela Casta\u00f1o",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-02-11",
+        "total":990000
+    },
+    {
+        "producto":"Teclado Mec\u00e1nico Rgb",
+        "categoria":"Gaming",
+        "precioUnitario":275000,
+        "cantidad":2,
+        "asesor":"Mateo Londo\u00f1o",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-02-03",
+        "total":550000
+    },
+    {
+        "producto":"Hub Usb-C 7 Puertos",
+        "categoria":"Gaming",
+        "precioUnitario":165000,
+        "cantidad":4,
+        "asesor":"Daniela Casta\u00f1o",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-01-25",
+        "total":660000
+    },
+    {
+        "producto":"Mouse Ergon\u00f3mico Inal\u00e1mbrico",
+        "categoria":"Gaming",
+        "precioUnitario":145000,
+        "cantidad":6,
+        "asesor":"Luisa Fernanda Gil",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-01-09",
+        "total":870000
+    },
+    {
+        "producto":"Aud\u00edfonos Bluetooth Pro",
+        "categoria":"Gaming",
+        "precioUnitario":189000,
+        "cantidad":5,
+        "asesor":"Sebasti\u00e1n R\u00edos",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-02-13",
+        "total":945000
+    },
+    {
+        "producto":"Cargador Inal\u00e1mbrico 15W",
+        "categoria":"Gaming",
+        "precioUnitario":98000,
+        "cantidad":5,
+        "asesor":"Daniela Casta\u00f1o",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-01-30",
+        "total":490000
+    },
+    {
+        "producto":"Aud\u00edfonos Bluetooth Pro",
+        "categoria":"Movilidad",
+        "precioUnitario":189000,
+        "cantidad":6,
+        "asesor":"Luisa Fernanda Gil",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-01-06",
+        "total":1134000
+    },
+    {
+        "producto":"C\u00e1mara Web Full Hd",
+        "categoria":"Gaming",
+        "precioUnitario":230000,
+        "cantidad":3,
+        "asesor":"Mateo Londo\u00f1o",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-01-26",
+        "total":690000
+    },
+    {
+        "producto":"L\u00e1mpara Led Con Puerto Usb",
+        "categoria":"Streaming",
+        "precioUnitario":88000,
+        "cantidad":6,
+        "asesor":"Luisa Fernanda Gil",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-02-24",
+        "total":528000
+    },
+    {
+        "producto":"L\u00e1mpara Led Con Puerto Usb",
+        "categoria":"Streaming",
+        "precioUnitario":88000,
+        "cantidad":3,
+        "asesor":"Camilo Herrera",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-03-07",
+        "total":264000
+    },
+    {
+        "producto":"L\u00e1mpara Led Con Puerto Usb",
+        "categoria":"Streaming",
+        "precioUnitario":88000,
+        "cantidad":6,
+        "asesor":"Sebasti\u00e1n R\u00edos",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-03-23",
+        "total":528000
+    },
+    {
+        "producto":"C\u00e1mara Web Full Hd",
+        "categoria":"Oficina",
+        "precioUnitario":230000,
+        "cantidad":5,
+        "asesor":"Andr\u00e9s Morales",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-02-17",
+        "total":1150000
+    },
+    {
+        "producto":"Auriculares Gamer Surround",
+        "categoria":"Gaming",
+        "precioUnitario":210000,
+        "cantidad":4,
+        "asesor":"Valeria Ospina",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-03-17",
+        "total":840000
+    },
+    {
+        "producto":"Mouse Ergon\u00f3mico Inal\u00e1mbrico",
+        "categoria":"Gaming",
+        "precioUnitario":145000,
+        "cantidad":3,
+        "asesor":"Luisa Fernanda Gil",
+        "sede":"Sin Sede",
+        "fecha":"2026-01-19",
+        "total":435000
+    },
+    {
+        "producto":"Smartwatch Serie 5",
+        "categoria":"Streaming",
+        "precioUnitario":320000,
+        "cantidad":4,
+        "asesor":"Sebasti\u00e1n R\u00edos",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-03-09",
+        "total":1280000
+    },
+    {
+        "producto":"L\u00e1mpara Led Con Puerto Usb",
+        "categoria":"Oficina",
+        "precioUnitario":88000,
+        "cantidad":6,
+        "asesor":"Sebasti\u00e1n R\u00edos",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-02-03",
+        "total":528000
+    },
+    {
+        "producto":"Soporte Para Laptop Ajustable",
+        "categoria":"Oficina",
+        "precioUnitario":115000,
+        "cantidad":3,
+        "asesor":"Camilo Herrera",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-02-02",
+        "total":345000
+    },
+    {
+        "producto":"Aud\u00edfonos Bluetooth Pro",
+        "categoria":"Hogar",
+        "precioUnitario":189000,
+        "cantidad":5,
+        "asesor":"Valeria Ospina",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-01-26",
+        "total":945000
+    },
+    {
+        "producto":"Hub Usb-C 7 Puertos",
+        "categoria":"Streaming",
+        "precioUnitario":165000,
+        "cantidad":2,
+        "asesor":"Andr\u00e9s Morales",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-03-09",
+        "total":330000
+    },
+    {
+        "producto":"Mouse Ergon\u00f3mico Inal\u00e1mbrico",
+        "categoria":"Otros",
+        "precioUnitario":145000,
+        "cantidad":1,
+        "asesor":"Mateo Londo\u00f1o",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-03-03",
+        "total":145000
+    },
+    {
+        "producto":"Auriculares Gamer Surround",
+        "categoria":"Hogar",
+        "precioUnitario":210000,
+        "cantidad":1,
+        "asesor":"Luisa Fernanda Gil",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-03-01",
+        "total":210000
+    },
+    {
+        "producto":"Aud\u00edfonos Bluetooth Pro",
+        "categoria":"Gaming",
+        "precioUnitario":189000,
+        "cantidad":2,
+        "asesor":"Camilo Herrera",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-02-03",
+        "total":378000
+    },
+    {
+        "producto":"Soporte Para Laptop Ajustable",
+        "categoria":"Oficina",
+        "precioUnitario":115000,
+        "cantidad":4,
+        "asesor":"Juliana Restrepo",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-02-15",
+        "total":460000
+    },
+    {
+        "producto":"Hub Usb-C 7 Puertos",
+        "categoria":"Hogar",
+        "precioUnitario":165000,
+        "cantidad":6,
+        "asesor":"Juliana Restrepo",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-02-28",
+        "total":990000
+    },
+    {
+        "producto":"Teclado Mec\u00e1nico Rgb",
+        "categoria":"Hogar",
+        "precioUnitario":275000,
+        "cantidad":1,
+        "asesor":"Valeria Ospina",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-01-10",
+        "total":275000
+    },
+    {
+        "producto":"Soporte Para Laptop Ajustable",
+        "categoria":"Streaming",
+        "precioUnitario":115000,
+        "cantidad":1,
+        "asesor":"Camilo Herrera",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-03-28",
+        "total":115000
+    },
+    {
+        "producto":"Mouse Ergon\u00f3mico Inal\u00e1mbrico",
+        "categoria":"Streaming",
+        "precioUnitario":145000,
+        "cantidad":6,
+        "asesor":"Mateo Londo\u00f1o",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-02-11",
+        "total":870000
+    },
+    {
+        "producto":"Teclado Mec\u00e1nico Rgb",
+        "categoria":"Streaming",
+        "precioUnitario":275000,
+        "cantidad":5,
+        "asesor":"Juliana Restrepo",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-02-23",
+        "total":1375000
+    },
+    {
+        "producto":"Teclado Mec\u00e1nico Rgb",
+        "categoria":"Movilidad",
+        "precioUnitario":275000,
+        "cantidad":2,
+        "asesor":"Sebasti\u00e1n R\u00edos",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-03-24",
+        "total":550000
+    },
+    {
+        "producto":"L\u00e1mpara Led Con Puerto Usb",
+        "categoria":"Oficina",
+        "precioUnitario":88000,
+        "cantidad":1,
+        "asesor":"Sebasti\u00e1n R\u00edos",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-03-08",
+        "total":88000
+    },
+    {
+        "producto":"Auriculares Gamer Surround",
+        "categoria":"Hogar",
+        "precioUnitario":210000,
+        "cantidad":2,
+        "asesor":"Mateo Londo\u00f1o",
+        "sede":"Sin Sede",
+        "fecha":"2026-03-07",
+        "total":420000
+    },
+    {
+        "producto":"Teclado Mec\u00e1nico Rgb",
+        "categoria":"Movilidad",
+        "precioUnitario":275000,
+        "cantidad":6,
+        "asesor":"Juliana Restrepo",
+        "sede":"Sin Sede",
+        "fecha":"2026-02-12",
+        "total":1650000
+    },
+    {
+        "producto":"Teclado Mec\u00e1nico Rgb",
+        "categoria":"Oficina",
+        "precioUnitario":275000,
+        "cantidad":1,
+        "asesor":"Valeria Ospina",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-01-08",
+        "total":275000
+    },
+    {
+        "producto":"Aud\u00edfonos Bluetooth Pro",
+        "categoria":"Streaming",
+        "precioUnitario":189000,
+        "cantidad":5,
+        "asesor":"Juliana Restrepo",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-03-18",
+        "total":945000
+    },
+    {
+        "producto":"Soporte Para Laptop Ajustable",
+        "categoria":"Movilidad",
+        "precioUnitario":115000,
+        "cantidad":1,
+        "asesor":"Valeria Ospina",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-01-08",
+        "total":115000
+    },
+    {
+        "producto":"Soporte Para Laptop Ajustable",
+        "categoria":"Hogar",
+        "precioUnitario":115000,
+        "cantidad":2,
+        "asesor":"Juliana Restrepo",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-03-14",
+        "total":230000
+    },
+    {
+        "producto":"C\u00e1mara Web Full Hd",
+        "categoria":"Oficina",
+        "precioUnitario":230000,
+        "cantidad":1,
+        "asesor":"Luisa Fernanda Gil",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-01-11",
+        "total":230000
+    },
+    {
+        "producto":"Smartwatch Serie 5",
+        "categoria":"Hogar",
+        "precioUnitario":320000,
+        "cantidad":1,
+        "asesor":"Daniela Casta\u00f1o",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-02-16",
+        "total":320000
+    },
+    {
+        "producto":"Cargador Inal\u00e1mbrico 15W",
+        "categoria":"Streaming",
+        "precioUnitario":98000,
+        "cantidad":2,
+        "asesor":"Mateo Londo\u00f1o",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-03-24",
+        "total":196000
+    },
+    {
+        "producto":"Mouse Ergon\u00f3mico Inal\u00e1mbrico",
+        "categoria":"Oficina",
+        "precioUnitario":145000,
+        "cantidad":6,
+        "asesor":"Valeria Ospina",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-02-07",
+        "total":870000
+    },
+    {
+        "producto":"Teclado Mec\u00e1nico Rgb",
+        "categoria":"Streaming",
+        "precioUnitario":275000,
+        "cantidad":5,
+        "asesor":"Andr\u00e9s Morales",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-01-07",
+        "total":1375000
+    },
+    {
+        "producto":"C\u00e1mara Web Full Hd",
+        "categoria":"Gaming",
+        "precioUnitario":230000,
+        "cantidad":6,
+        "asesor":"Daniela Casta\u00f1o",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-02-25",
+        "total":1380000
+    },
+    {
+        "producto":"Mouse Ergon\u00f3mico Inal\u00e1mbrico",
+        "categoria":"Gaming",
+        "precioUnitario":145000,
+        "cantidad":1,
+        "asesor":"Daniela Casta\u00f1o",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-01-06",
+        "total":145000
+    },
+    {
+        "producto":"L\u00e1mpara Led Con Puerto Usb",
+        "categoria":"Oficina",
+        "precioUnitario":88000,
+        "cantidad":5,
+        "asesor":"Sebasti\u00e1n R\u00edos",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-02-05",
+        "total":440000
+    },
+    {
+        "producto":"Teclado Mec\u00e1nico Rgb",
+        "categoria":"Streaming",
+        "precioUnitario":275000,
+        "cantidad":4,
+        "asesor":"Daniela Casta\u00f1o",
+        "sede":"Centro Comercial Viva",
+        "fecha":"2026-02-24",
+        "total":1100000
+    },
+    {
+        "producto":"Cargador Inal\u00e1mbrico 15W",
+        "categoria":"Oficina",
+        "precioUnitario":98000,
+        "cantidad":1,
+        "asesor":"Juliana Restrepo",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-01-19",
+        "total":98000
+    },
+    {
+        "producto":"Teclado Mec\u00e1nico Rgb",
+        "categoria":"Oficina",
+        "precioUnitario":275000,
+        "cantidad":1,
+        "asesor":"Sebasti\u00e1n R\u00edos",
+        "sede":"Centro Comercial El Tesoro",
+        "fecha":"2026-03-15",
+        "total":275000
+    },
+    {
+        "producto":"Hub Usb-C 7 Puertos",
+        "categoria":"Oficina",
+        "precioUnitario":165000,
+        "cantidad":6,
+        "asesor":"Juliana Restrepo",
+        "sede":"Centro Comercial Santaf\u00e9",
+        "fecha":"2026-02-22",
+        "total":990000
+    }
+]

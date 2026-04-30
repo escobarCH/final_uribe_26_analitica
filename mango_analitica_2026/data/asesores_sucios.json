@@ -1,0 +1,74 @@
+[
+    {
+        "id":1,
+        "nombre":"Camilo Herrera",
+        "salario_base":0.0,
+        "documento":"10023456",
+        "fechaIngreso":1647302400000,
+        "sede":"Centro Comercial El Tesoro"
+    },
+    {
+        "id":2,
+        "nombre":"Valeria Ospina",
+        "salario_base":0.0,
+        "documento":"10034567",
+        "fechaIngreso":1625097600000,
+        "sede":"Centro Comercial Santaf\u00e9"
+    },
+    {
+        "id":3,
+        "nombre":"Sebasti\u00e1n R\u00edos",
+        "salario_base":null,
+        "documento":"10045678",
+        "fechaIngreso":1674172800000,
+        "sede":"Centro Comercial El Tesoro"
+    },
+    {
+        "id":4,
+        "nombre":"Daniela Casta\u00f1o",
+        "salario_base":2900000.0,
+        "documento":"10056789",
+        "fechaIngreso":1599696000000,
+        "sede":"Centro Comercial Viva"
+    },
+    {
+        "id":5,
+        "nombre":"MATEO LONDO\u00d1O",
+        "salario_base":2700000.0,
+        "documento":"10067890",
+        "fechaIngreso":1667606400000,
+        "sede":"Centro Comercial Santaf\u00e9"
+    },
+    {
+        "id":6,
+        "nombre":"Luisa Fernanda Gil",
+        "salario_base":2850000.0,
+        "documento":null,
+        "fechaIngreso":1618704000000,
+        "sede":"Centro Comercial Viva"
+    },
+    {
+        "id":7,
+        "nombre":"Andr\u00e9s Morales",
+        "salario_base":0.0,
+        "documento":"10089012",
+        "fechaIngreso":1688083200000,
+        "sede":"Centro Comercial El Tesoro"
+    },
+    {
+        "id":8,
+        "nombre":"Juliana Restrepo",
+        "salario_base":2950000.0,
+        "documento":null,
+        "fechaIngreso":1581638400000,
+        "sede":"Centro Comercial Santaf\u00e9"
+    },
+    {
+        "id":1,
+        "nombre":"Camilo Herrera",
+        "salario_base":0.0,
+        "documento":"10023456",
+        "fechaIngreso":1647302400000,
+        "sede":"Centro Comercial El Tesoro"
+    }
+]

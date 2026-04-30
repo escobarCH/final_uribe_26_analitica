@@ -1,0 +1,123 @@
+producto,categoria,precioUnitario,cantidad,asesor,sede,fecha,total
+teclado mecánico rgb,Hogar,275000.0,4.0,Andrés Morales,Centro Comercial El Tesoro,2026-03-30 00:00:00,1100000
+Teclado Mecánico RGB,Streaming,275000.0,6.0,LUISA FERNANDA GIL,Centro Comercial Viva,2026-02-09 00:00:00,1650000
+mouse ergonómico inalámbrico,Hogar,145000.0,2.0,Juliana Restrepo,Centro Comercial Santafé,2026-01-19 00:00:00,290000
+Hub USB-C 7 Puertos,Streaming,165000.0,1.0,Mateo Londoño,Centro Comercial Santafé,2026-01-27 00:00:00,165000
+Audífonos Bluetooth Pro,desconocida,189000.0,5.0,Daniela Castaño,Centro Comercial Viva,2026-01-14 00:00:00,945000
+Smartwatch Serie 5  ,Movilidad,320000.0,6.0,Juliana Restrepo,Centro Comercial Santafé,2026-03-07 00:00:00,1920000
+Lámpara LED con Puerto USB,Streaming,88000.0,3.0,Camilo Herrera,Centro Comercial El Tesoro,21/02/2026,264000
+mouse ergonómico inalámbrico,Streaming,145000.0,1.0,Sebastián Ríos,Centro Comercial El Tesoro,2026-01-13 00:00:00,145000
+auriculares gamer surround,Oficina,210000.0,6.0,Daniela Castaño,Centro Comercial Viva,2026-01-16 00:00:00,1260000
+Smartwatch Serie 5,Streaming,320000.0,1.0,Camilo Herrera,Centro Comercial El Tesoro,2026-03-19 00:00:00,8077
+Soporte para Laptop Ajustable,Hogar,115000.0,2.0,Luisa Fernanda Gil,,2026-01-20 00:00:00,230000
+Teclado Mecánico RGB,Hogar,275000.0,2.0,Juliana Restrepo,Centro Comercial Santafé,2026-03-08 00:00:00,518524
+Hub USB-C 7 Puertos,Hogar,165000.0,2.0,ANDRÉS MORALES,Centro Comercial El Tesoro,2026-02-23 00:00:00,330000
+Cargador Inalámbrico 15W,Gaming,98000.0,0.0,Valeria Ospina,Centro Comercial Santafé,2026-02-06 00:00:00,392000
+Mouse Ergonómico Inalámbrico,Hogar,145000.0,,Mateo Londoño,Centro Comercial Santafé,2026-03-31 00:00:00,145000
+Audífonos Bluetooth Pro,Gaming,189000.0,1.0,DANIELA CASTAÑO,Centro Comercial Viva,2026-02-03 00:00:00,189000
+Cargador Inalámbrico 15W,Oficina,98000.0,1.0,Mateo Londoño,Centro Comercial Santafé,2026-02-13 00:00:00,557539
+Auriculares Gamer Surround,Oficina,210000.0,6.0,Andrés Morales,Centro Comercial El Tesoro,2026-01-15 00:00:00,1260000
+Cargador Inalámbrico 15W,Streaming,98000.0,,Andrés Morales,Centro Comercial El Tesoro,2026-01-19 00:00:00,490000
+Smartwatch Serie 5,Movilidad,320000.0,3.0,LUISA FERNANDA GIL,Centro Comercial Viva,2026-01-26 00:00:00,960000
+Teclado Mecánico RGB,Hogar,,3.0,Camilo Herrera,Centro Comercial El Tesoro,2026-03-22 00:00:00,825000
+Lámpara LED con Puerto USB,Hogar,88000.0,3.0,Valeria Ospina,Centro Comercial Santafé,2026-02-05 00:00:00,664463
+Audífonos Bluetooth Pro,Gaming,189000.0,6.0,DANIELA CASTAÑO,Centro Comercial Viva,2026-03-26 00:00:00,1134000
+teclado mecánico rgb,Streaming,275000.0,2.0,Sebastián Ríos,Centro Comercial El Tesoro,2026-03-05 00:00:00,550000
+Smartwatch Serie 5,Movilidad,,5.0,Valeria Ospina,Centro Comercial Santafé,2026-03-08 00:00:00,1600000
+Lámpara LED con Puerto USB,Streaming,88000.0,6.0,SEBASTIÁN RÍOS,Centro Comercial El Tesoro,2026-01-16 00:00:00,528000
+Lámpara LED con Puerto USB,Oficina,,4.0,Valeria Ospina,Centro Comercial Santafé,2026-02-26 00:00:00,352000
+Cargador Inalámbrico 15W,Hogar,98000.0,6.0,SEBASTIÁN RÍOS,Centro Comercial El Tesoro,2026-01-16 00:00:00,588000
+Soporte para Laptop Ajustable,Hogar,115000.0,2.0,Daniela Castaño,,2026-02-19 00:00:00,230000
+Cargador Inalámbrico 15W,Hogar,98000.0,,Andrés Morales,Centro Comercial El Tesoro,2026-01-15 00:00:00,294000
+Smartwatch Serie 5,Streaming,320000.0,3.0,Sebastián Ríos,Centro Comercial El Tesoro,2026-02-23 00:00:00,960000
+Lámpara LED con Puerto USB,Gaming,88000.0,4.0,Sebastián Ríos,Centro Comercial El Tesoro,2026-01-18 00:00:00,352000
+Hub USB-C 7 Puertos,Oficina,165000.0,4.0,Mateo Londoño,Centro Comercial Santafé,17/01/2026,660000
+auriculares gamer surround,Oficina,210000.0,2.0,Juliana Restrepo,Centro Comercial Santafé,2026-02-01 00:00:00,420000
+Mouse Ergonómico Inalámbrico,Oficina,145000.0,6.0,Luisa Fernanda Gil,Centro Comercial Viva,2026-02-15 00:00:00,870000
+Mouse Ergonómico Inalámbrico,desconocida,145000.0,4.0,Juliana Restrepo,Centro Comercial Santafé,2026-01-11 00:00:00,580000
+Soporte para Laptop Ajustable,Oficina,115000.0,,Daniela Castaño,Centro Comercial Viva,2026-01-10 00:00:00,345000
+Teclado Mecánico RGB,desconocida,275000.0,1.0,Andrés Morales,Centro Comercial El Tesoro,2026-02-11 00:00:00,275000
+Teclado Mecánico RGB,Movilidad,,2.0,Daniela Castaño,Centro Comercial Viva,2026-02-25 00:00:00,550000
+Mouse Ergonómico Inalámbrico,desconocida,145000.0,5.0,Juliana Restrepo,Centro Comercial Santafé,2026-02-19 00:00:00,725000
+Hub USB-C 7 Puertos,Hogar,165000.0,3.0,Juliana Restrepo,Centro Comercial Santafé,2026-03-18 00:00:00,301792
+Hub USB-C 7 Puertos,Streaming,165000.0,1.0,VALERIA OSPINA,Centro Comercial Santafé,2026-02-28 00:00:00,165000
+Smartwatch Serie 5,Streaming,320000.0,2.0,Andrés Morales,,2026-03-13 00:00:00,640000
+cámara web full hd,Movilidad,230000.0,4.0,Juliana Restrepo,Centro Comercial Santafé,2026-02-03 00:00:00,920000
+Auriculares Gamer Surround,Gaming,,1.0,Luisa Fernanda Gil,Centro Comercial Viva,2026-03-08 00:00:00,210000
+Mouse Ergonómico Inalámbrico  ,Streaming,145000.0,5.0,Daniela Castaño,Centro Comercial Viva,2026-03-31 00:00:00,725000
+Soporte para Laptop Ajustable,Streaming,,2.0,Juliana Restrepo,Centro Comercial Santafé,2026-01-16 00:00:00,230000
+cámara web full hd,Streaming,230000.0,4.0,Sebastián Ríos,Centro Comercial El Tesoro,2026-01-11 00:00:00,920000
+Lámpara LED con Puerto USB,Oficina,88000.0,1.0,SEBASTIÁN RÍOS,Centro Comercial El Tesoro,2026-03-19 00:00:00,88000
+Cargador Inalámbrico 15W,desconocida,98000.0,3.0,Valeria Ospina,Centro Comercial Santafé,2026-02-15 00:00:00,294000
+Teclado Mecánico RGB  ,Movilidad,275000.0,5.0,Juliana Restrepo,Centro Comercial Santafé,2026-01-19 00:00:00,1375000
+Smartwatch Serie 5,Oficina,320000.0,1.0,LUISA FERNANDA GIL,Centro Comercial Viva,2026-02-08 00:00:00,320000
+Audífonos Bluetooth Pro,Gaming,189000.0,,Daniela Castaño,Centro Comercial Viva,2026-02-10 00:00:00,945000
+Cargador Inalámbrico 15W,Oficina,98000.0,4.0,ANDRÉS MORALES,Centro Comercial El Tesoro,2026-01-05 00:00:00,392000
+cámara web full hd,Gaming,230000.0,3.0,Andrés Morales,Centro Comercial El Tesoro,2026-02-25 00:00:00,690000
+Lámpara LED con Puerto USB,Hogar,88000.0,4.0,VALERIA OSPINA,Centro Comercial Santafé,2026-03-15 00:00:00,352000
+Cargador Inalámbrico 15W,Streaming,98000.0,-2.0,Andrés Morales,Centro Comercial El Tesoro,2026-01-15 00:00:00,98000
+Soporte para Laptop Ajustable,Streaming,115000.0,-2.0,Daniela Castaño,Centro Comercial Viva,2026-03-13 00:00:00,230000
+Hub USB-C 7 Puertos,Streaming,165000.0,6.0,Andrés Morales,Centro Comercial El Tesoro,15/03/2026,990000
+Lámpara LED con Puerto USB,Oficina,88000.0,2.0,Sebastián Ríos,Centro Comercial El Tesoro,08/03/2026,176000
+Teclado Mecánico RGB,Gaming,275000.0,2.0,Sebastián Ríos,Centro Comercial El Tesoro,2026-03-27 00:00:00,550000
+Hub USB-C 7 Puertos,Oficina,,6.0,Andrés Morales,Centro Comercial El Tesoro,2026-03-06 00:00:00,990000
+Smartwatch Serie 5,Hogar,320000.0,1.0,Mateo Londoño,Centro Comercial Santafé,2026-03-29 00:00:00,320000
+Teclado Mecánico RGB,desconocida,275000.0,5.0,Camilo Herrera,Centro Comercial El Tesoro,2026-03-06 00:00:00,1375000
+Audífonos Bluetooth Pro,Hogar,189000.0,2.0,DANIELA CASTAÑO,Centro Comercial Viva,2026-01-27 00:00:00,378000
+Smartwatch Serie 5  ,Streaming,320000.0,2.0,Valeria Ospina,Centro Comercial Santafé,2026-01-27 00:00:00,640000
+Teclado Mecánico RGB,Gaming,,3.0,Sebastián Ríos,Centro Comercial El Tesoro,2026-02-12 00:00:00,825000
+Smartwatch Serie 5,desconocida,320000.0,6.0,Valeria Ospina,Centro Comercial Santafé,2026-03-03 00:00:00,1920000
+Hub USB-C 7 Puertos,Oficina,165000.0,6.0,Daniela Castaño,Centro Comercial Viva,2026-02-11 00:00:00,990000
+Teclado Mecánico RGB,Gaming,275000.0,2.0,Mateo Londoño,Centro Comercial Santafé,03/02/2026,550000
+Hub USB-C 7 Puertos  ,Gaming,165000.0,4.0,Daniela Castaño,Centro Comercial Viva,2026-01-25 00:00:00,660000
+Mouse Ergonómico Inalámbrico,Gaming,145000.0,6.0,LUISA FERNANDA GIL,Centro Comercial Viva,2026-01-09 00:00:00,870000
+Audífonos Bluetooth Pro  ,Gaming,189000.0,5.0,Sebastián Ríos,Centro Comercial El Tesoro,2026-02-13 00:00:00,945000
+Cargador Inalámbrico 15W,Gaming,98000.0,5.0,Daniela Castaño,Centro Comercial Viva,2026-01-30 00:00:00,927241
+Audífonos Bluetooth Pro,Movilidad,189000.0,6.0,Luisa Fernanda Gil,Centro Comercial Viva,2026-01-06 00:00:00,972247
+Cámara Web Full HD  ,Gaming,230000.0,3.0,Mateo Londoño,Centro Comercial Santafé,2026-01-26 00:00:00,690000
+lámpara led con puerto usb,Streaming,88000.0,6.0,Luisa Fernanda Gil,Centro Comercial Viva,2026-02-24 00:00:00,528000
+Lámpara LED con Puerto USB,Streaming,88000.0,3.0,Camilo Herrera,Centro Comercial El Tesoro,2026-03-07 00:00:00,264000
+Lámpara LED con Puerto USB,Streaming,88000.0,6.0,Sebastián Ríos,Centro Comercial El Tesoro,2026-03-23 00:00:00,411759
+Cámara Web Full HD  ,Oficina,230000.0,5.0,Andrés Morales,Centro Comercial El Tesoro,2026-02-17 00:00:00,1150000
+auriculares gamer surround,Gaming,210000.0,4.0,Valeria Ospina,Centro Comercial Santafé,2026-03-17 00:00:00,840000
+Cargador Inalámbrico 15W,Oficina,,2.0,Mateo Londoño,Centro Comercial Santafé,2026-03-13 00:00:00,196000
+Mouse Ergonómico Inalámbrico,Gaming,145000.0,3.0,Luisa Fernanda Gil,,2026-01-19 00:00:00,435000
+Smartwatch Serie 5,Streaming,320000.0,4.0,Sebastián Ríos,Centro Comercial El Tesoro,09/03/2026,1280000
+Lámpara LED con Puerto USB,Oficina,88000.0,6.0,Sebastián Ríos,Centro Comercial El Tesoro,2026-02-03 00:00:00,528000
+Soporte para Laptop Ajustable,Oficina,115000.0,3.0,Camilo Herrera,Centro Comercial El Tesoro,2026-02-02 00:00:00,560306
+Audífonos Bluetooth Pro,Hogar,189000.0,5.0,Valeria Ospina,Centro Comercial Santafé,2026-01-26 00:00:00,945000
+Hub USB-C 7 Puertos,Streaming,165000.0,2.0,Andrés Morales,Centro Comercial El Tesoro,2026-03-09 00:00:00,330000
+Cargador Inalámbrico 15W,Movilidad,,4.0,Valeria Ospina,Centro Comercial Santafé,2026-02-19 00:00:00,392000
+Mouse Ergonómico Inalámbrico,desconocida,145000.0,1.0,Mateo Londoño,Centro Comercial Santafé,2026-03-03 00:00:00,145000
+auriculares gamer surround,Hogar,210000.0,1.0,Luisa Fernanda Gil,Centro Comercial Viva,2026-03-01 00:00:00,210000
+Audífonos Bluetooth Pro,Gaming,189000.0,2.0,Camilo Herrera,Centro Comercial El Tesoro,2026-02-03 00:00:00,28819
+Soporte para Laptop Ajustable,Oficina,115000.0,4.0,JULIANA RESTREPO,Centro Comercial Santafé,2026-02-15 00:00:00,460000
+hub usb-c 7 puertos,Hogar,165000.0,6.0,Juliana Restrepo,Centro Comercial Santafé,2026-02-28 00:00:00,990000
+Teclado Mecánico RGB,Hogar,275000.0,-2.0,Valeria Ospina,Centro Comercial Santafé,2026-01-10 00:00:00,550000
+Soporte para Laptop Ajustable  ,Streaming,115000.0,1.0,Camilo Herrera,Centro Comercial El Tesoro,2026-03-28 00:00:00,115000
+Mouse Ergonómico Inalámbrico,Streaming,145000.0,6.0,Mateo Londoño,Centro Comercial Santafé,2026-02-11 00:00:00,736181
+Teclado Mecánico RGB,Streaming,275000.0,5.0,Juliana Restrepo,Centro Comercial Santafé,23/02/2026,1375000
+Teclado Mecánico RGB,Movilidad,275000.0,2.0,Sebastián Ríos,Centro Comercial El Tesoro,2026-03-24 00:00:00,86212
+Lámpara LED con Puerto USB,Oficina,88000.0,1.0,Sebastián Ríos,Centro Comercial El Tesoro,08/03/2026,88000
+Auriculares Gamer Surround,Hogar,210000.0,2.0,Mateo Londoño,,2026-03-07 00:00:00,420000
+Teclado Mecánico RGB,Movilidad,275000.0,6.0,Juliana Restrepo,,2026-02-12 00:00:00,1650000
+Teclado Mecánico RGB,Oficina,275000.0,1.0,VALERIA OSPINA,Centro Comercial Santafé,2026-01-08 00:00:00,275000
+Audífonos Bluetooth Pro,Streaming,189000.0,5.0,JULIANA RESTREPO,Centro Comercial Santafé,2026-03-18 00:00:00,945000
+Soporte para Laptop Ajustable  ,Movilidad,115000.0,1.0,Valeria Ospina,Centro Comercial Santafé,2026-01-08 00:00:00,115000
+Cargador Inalámbrico 15W,Movilidad,,4.0,Luisa Fernanda Gil,Centro Comercial Viva,2026-01-05 00:00:00,392000
+Soporte para Laptop Ajustable  ,Hogar,115000.0,2.0,Juliana Restrepo,Centro Comercial Santafé,2026-03-14 00:00:00,230000
+Cámara Web Full HD  ,Oficina,230000.0,1.0,Luisa Fernanda Gil,Centro Comercial Viva,2026-01-11 00:00:00,230000
+Smartwatch Serie 5,Hogar,320000.0,1.0,Daniela Castaño,Centro Comercial Viva,16/02/2026,320000
+Cargador Inalámbrico 15W,Streaming,98000.0,2.0,Mateo Londoño,Centro Comercial Santafé,2026-03-24 00:00:00,377097
+Mouse Ergonómico Inalámbrico,Oficina,145000.0,6.0,Valeria Ospina,Centro Comercial Santafé,2026-02-07 00:00:00,659866
+Teclado Mecánico RGB,Streaming,275000.0,5.0,ANDRÉS MORALES,Centro Comercial El Tesoro,2026-01-07 00:00:00,1375000
+Cámara Web Full HD  ,Gaming,230000.0,6.0,Daniela Castaño,Centro Comercial Viva,2026-02-25 00:00:00,1380000
+Mouse Ergonómico Inalámbrico,Gaming,145000.0,1.0,Daniela Castaño,Centro Comercial Viva,2026-01-06 00:00:00,786008
+Lámpara LED con Puerto USB  ,Oficina,88000.0,5.0,Sebastián Ríos,Centro Comercial El Tesoro,2026-02-05 00:00:00,440000
+Teclado Mecánico RGB,Streaming,275000.0,4.0,Daniela Castaño,Centro Comercial Viva,2026-02-24 00:00:00,1100000
+Cargador Inalámbrico 15W,Oficina,98000.0,,Juliana Restrepo,Centro Comercial Santafé,2026-01-19 00:00:00,196000
+Cargador Inalámbrico 15W,Oficina,98000.0,1.0,ANDRÉS MORALES,Centro Comercial El Tesoro,2026-01-19 00:00:00,98000
+Teclado Mecánico RGB,Oficina,275000.0,-2.0,Sebastián Ríos,Centro Comercial El Tesoro,2026-03-15 00:00:00,825000
+Hub USB-C 7 Puertos  ,Oficina,165000.0,6.0,Juliana Restrepo,Centro Comercial Santafé,2026-02-22 00:00:00,990000
+teclado mecánico rgb,Hogar,275000.0,4.0,Andrés Morales,Centro Comercial El Tesoro,2026-03-30 00:00:00,1100000
+mouse ergonómico inalámbrico,Hogar,145000.0,2.0,Juliana Restrepo,Centro Comercial Santafé,2026-01-19 00:00:00,290000

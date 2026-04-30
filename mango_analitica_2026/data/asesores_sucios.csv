@@ -1,0 +1,10 @@
+id,nombre,salario_base,documento,fechaIngreso,sede
+1,Camilo Herrera,0.0,10023456,2022-03-15,Centro Comercial El Tesoro
+2,Valeria Ospina,0.0,10034567,2021-07-01,Centro Comercial Santafé
+3,Sebastián Ríos,,10045678,2023-01-20,Centro Comercial El Tesoro
+4,Daniela Castaño,2900000.0,10056789,2020-09-10,Centro Comercial Viva
+5,MATEO LONDOÑO,2700000.0,10067890,2022-11-05,Centro Comercial Santafé
+6,Luisa Fernanda Gil,2850000.0,,2021-04-18,Centro Comercial Viva
+7,Andrés Morales,0.0,10089012,2023-06-30,Centro Comercial El Tesoro
+8,Juliana Restrepo,2950000.0,,2020-02-14,Centro Comercial Santafé
+1,Camilo Herrera,0.0,10023456,2022-03-15,Centro Comercial El Tesoro
